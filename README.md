@@ -133,3 +133,10 @@ Champion Standing-Wave Cancellation: damobvopqrnc7397s1fg (Achieving 99.45% raw 
 ​Citation
 
 ​Please cite this work via Zenodo DOI: (https://doi.org/10.5281/zenodo.22898763)
+
+---
+
+## December 10, 2026 Update (v.1.0.3) — Physical-SWAP Hardware Follow-Up (`ibm_marrakesh`)
+
+- **`physical_swap_hardware_followup.csv`**: 101 verified rows across 12 `ibm_marrakesh` hardware studies executed at `optimization_level=1` (`2,048` shots/circuit, `25–181` uncompressed native `cz` gates) spanning 6-qubit/7-qubit linear chains and a 12-qubit horseshoe loop.
+- **`Dynamical_Entanglement_Preservation_Updated.pdf`**: Updated manuscript integrating both the `v.1.0.2` (`optimization_level=3`, `Compiled 2Q = 1`) baseline and the December 10, 2026 (`optimization_level=1`) physical-SWAP benchmarks, protocols (`STAGGERED_XY`/`MRG`, `TRUE_PANE_BOTH`, `TRIPLE_120_360`, `ZZ`-stress echo), hardware-limit findings, and readout-mitigated (`M_inv`) + 1x/3x Richardson ZNE results (`0.9518` fidelity on 6Q `STAGGERED_MRG`; `0.8527` on 12Q `TRIPLE_120_360`).
